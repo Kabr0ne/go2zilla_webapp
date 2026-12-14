@@ -1,6 +1,7 @@
 # Projet Go2Viz
 
-Le projet Go2Viz est une WebApp qui vise à remplacer Rviz2 sur la Jetson du Unitree GO2 "Go2zilla"
+Le projet Go2Viz est une WebApp qui vise à remplacer Rviz2 sur la Jetson du Unitree GO2 "Go2zilla".
+
 Au lieu d'avoir un système local uniquement sur la Jetson (SLAM, Navigation + Rendu visuel), on déporte la visualisation et le pilotage de la navigation sur un navigateur : la Jetson n'envoie que les topics Ros2 via la stack foxglove_bridge.
 
 ## Arborescence du projet (à insérer)

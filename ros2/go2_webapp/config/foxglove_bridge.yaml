@@ -1,0 +1,35 @@
+#Fichier de config du bridge pour la Jetson
+
+foxglove_bridge:
+  ros__parameters:
+
+    #config réseau
+    port: 8765
+    address: 0.0.0.0
+
+    #QoS à vérifier
+    max_qos_depth: 10
+    send_buffer_limit: 20000000 #20mo max -> crée de la latence si on perd le wifi -> à baisser le plus possible lors de futures tests
+
+    capabilities:
+      ["clientPublish"]
+
+    #whitelist des topics qu'on envoie sur le wifi
+    topic_whitelist:
+      - '^/scan$'
+      - '^/tf$'
+      - '^/tf_static$'
+      - '^/robot_description$'
+      - '^/map$' #temporaire pour le dev, un autre topic qui enverra une map plus légère pour éviter de surcharger le wifi
+      - '^/map_metadata$'
+      - '^/pose$'
+      - '^/diagnostics$'
+      - '^/plan$'
+      - '^/particle_cloud$'
+      - '^/local_costmap/costmap$'
+      - '^/goal_pose$'
+      - '^/initialpose$'
+
+    client_topic_whitelist:
+      - "^/cmd_vel$" #pour une futur possible téléopération
+      - "^/goal_pose"
