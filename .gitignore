@@ -4,9 +4,13 @@ log/
 __pycache__/
 node_modules/
 dist/
+#ros_bag
 *.db3
 *.mcap
+#Cartographie SLAM
 *.pgm
 *.posegraph
 *.data
+
+#Stack Sim
 ros2/go2_sim
