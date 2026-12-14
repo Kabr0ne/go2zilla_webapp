@@ -1,0 +1,12 @@
+build/
+install/
+log/
+__pycache__/
+node_modules/
+dist/
+*.db3
+*.mcap
+*.pgm
+*.posegraph
+*.data
+ros2/go2_sim
