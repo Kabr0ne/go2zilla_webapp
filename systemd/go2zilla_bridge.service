@@ -6,6 +6,8 @@ Wants=network-online.target
 [Service]
 Type=simple
 User=go2zilla
+ExecStartPre=/bin/bash -c 'until ip -4 addr show eno1 | grep -q "inet "; do sleep 2; done'
+TimeoutStartSec=infinity
 ExecStart=/bin/bash -c 'source /home/go2zilla/go2_robot/setup.sh && source /home/go2zilla/go2zilla_webapp/install/setup.bash && exec ros2 launch go2_webapp webapp.launch.py'
 Restart=always
 RestartSec=5
