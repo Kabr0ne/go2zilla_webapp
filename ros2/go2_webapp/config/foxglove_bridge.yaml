@@ -8,6 +8,7 @@ foxglove_bridge:
     address: 0.0.0.0
 
     #QoS à vérifier
+    min_qos_depth: 10
     max_qos_depth: 10
     send_buffer_limit: 20000000 #20mo max -> crée de la latence si on perd le wifi -> à baisser le plus possible lors de futures tests
 
