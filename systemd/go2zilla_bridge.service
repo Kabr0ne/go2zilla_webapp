@@ -1,0 +1,16 @@
+[Unit]
+Description=Go2Viz - foxglove_bridge
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=go2zilla
+ExecStart=/bin/bash -c 'source /home/go2zilla/go2_robot/setup.sh && source /home/go2zilla/go2zilla_webapp/install/setup.bash && exec ros2 launch go2_webapp webapp.launch.py'
+Restart=always
+RestartSec=5
+KillSignal=SIGINT
+TimeoutStopSec=15
+
+[Install]
+WantedBy=multi-user.target
