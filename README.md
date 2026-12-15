@@ -5,18 +5,18 @@ Le projet Go2Viz est une WebApp qui vise à remplacer RViz2 sur la Jetson du Uni
 Au lieu d'avoir un système local uniquement sur la Jetson (SLAM, Navigation + Rendu visuel), on déporte la visualisation et le pilotage de la navigation sur un navigateur : la Jetson n'envoie que les topics Ros2 via la stack foxglove_bridge.
 
 ## Arborescence du projet
+```
 .
-├── backend -> Dossier Backend (FastAPI)
-├── docs  -> Futur documentation
-├── frontend -> Dossier Frontend (Vite, ThreeJS, TypeScript)
-├── log
-├── ros2 -> Package Ros2 (Launch + Bridge avec config foxglove_bridge)
-│   └── go2_webapp
-│       ├── config
-│       ├── go2_webapp
-│       ├── launch
-└── systemd
-
+├── backend      -> Backend (FastAPI)
+├── docs         -> Documentation (à venir)
+├── frontend     -> Frontend (Vite, Three.js, TypeScript)
+├── ros2
+│   └── go2_webapp   -> Package ROS 2 (launch + config de foxglove_bridge)
+│       ├── config
+│       ├── go2_webapp
+│       └── launch
+└── systemd      -> Services lancés au démarrage de la Jetson
+```
 ## Cible
 Code écrit pour la Jetson du Unitree GO2 (ROS 2 Humble, CycloneDDS)
 
